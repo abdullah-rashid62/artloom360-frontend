@@ -1,0 +1,99 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+.\!text-danger {
+
+  --tw-text-opacity: 1 !important;
+  color: #A1A1AA !important;
+}
+
+.add-note-text-area:hover,
+.add-note-text-area,
+.add-note-text-area:focus,
+.add-note-text-area:focus-visible,
+.add-note-text-area:focus-within,
+.add-note-text-area:active {
+
+  --tw-text-opacity: 0 !important;
+  color: #A1A1AA !important;
+  border-color: #1C1B1B !important;
+  outline: none !important;
+  /* Optional: removes blue focus outline */
+  box-shadow: none !important;
+  /* Optional: removes shadow effects */
+  background-color: #1C1B1B !important;
+}
+
+/* Keep border the same on focus/selected */
+.form-field-border:hover,
+.form-field-border,
+.form-field-border:focus,
+.form-field-border:focus-visible,
+.form-field-border:focus-within,
+.form-field-border:active {
+  border-color: #1C1B1B !important;
+  outline: none !important;
+  /* Optional: removes blue focus outline */
+  box-shadow: none !important;
+  /* Optional: removes shadow effects */
+}
+
+/* Keep border the same on focus/selected */
+.form-narrative-editor:hover,
+.form-narrative-editor {
+  border-color: #3F3F46 !important;
+  outline: none !important;
+  /* Optional: removes blue focus outline */
+  box-shadow: none !important;
+  /* Optional: removes shadow effects */
+}
+
+.form-narrative-editor:focus,
+.form-narrative-editor:focus-visible,
+.form-narrative-editor:focus-within,
+.form-narrative-editor:active {
+  border-color: #A1A1AA !important;
+  outline: none !important;
+  /* Optional: removes blue focus outline */
+  box-shadow: none !important;
+  /* Optional: removes shadow effects */
+}
+
+.react-flow__controls-button {
+  background-color: #222 !important;
+  color: white !important;
+  border-bottom: none !important;
+}
+
+/* Hide scrollbar by default */
+.custom-scrollbar {
+  scrollbar-width: none;
+  /* Firefox */
+  -ms-overflow-style: none;
+  /* IE 10+ */
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 0px;
+  height: 0px;
+}
+
+/* On hover, show the scrollbar */
+.custom-scrollbar:hover {
+  scrollbar-width: thin;
+  scrollbar-color: #555 #1c1b1b;
+}
+
+.custom-scrollbar:hover::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scrollbar:hover::-webkit-scrollbar-thumb {
+  background-color: #555;
+  border-radius: 8px;
+  border: 1px solid #1c1b1b;
+}
